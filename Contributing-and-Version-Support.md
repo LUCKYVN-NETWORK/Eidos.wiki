@@ -37,7 +37,7 @@ mvn -B -Dcook.skip=true clean test package
 
 ## Test Coverage & Multi-Version Verification
 
-* **Offline reactor suite (`445` tests):** `core` (`372`), `nms/common` (`21`), `nms/v1_21_4` (`26` real-packet and ordering tests), and `nms/v1_21_11` (`26` real-packet and ordering tests), plus repeatability stress/race passes (`ScopeRaceStressTest`, `RenderRaceTest`, `RenderBudgetStressTest`, `FrameFlushDispatchBenchmarkTest`).
+* **Offline reactor suite (`447` tests):** `core` (`373`), `nms/common` (`22`), `nms/v1_21_4` (`26` real-packet and ordering tests), and `nms/v1_21_11` (`26` real-packet and ordering tests), plus repeatability stress/race passes (`ScopeRaceStressTest`, `RenderRaceTest`, `RenderBudgetStressTest`, `FrameFlushDispatchBenchmarkTest`).
 * **Live server & bot verification:** Verified on both **Paper `1.21.4`** and **Leaf `1.21.11`** with automated headless bots — covering version adapter startup, PlugMan reload & reload-guard protection, live consumer contract & wire packets (all 5 virtual entity types, `PacketFrame` + particles + sounds, `LaneFlow`, `PlayerLocator`), 20-bot / 200-entity orbit/teleport/metadata load, and zero-leak disconnect checks.
 
 ---
